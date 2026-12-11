@@ -1,7 +1,7 @@
 # Herramienta Epidemiológica Dual (R + Stata)
 
 **Práctica II — Software para la Gestión de Bases de Datos (Temas 9 y 10)**
-**Repositorio:** <https://github.com/clausuan/practica2>
+**Repositorio:** <https://github.com/clausuan/practica2> 
 
 ## 1. Descripción y objetivo
 
